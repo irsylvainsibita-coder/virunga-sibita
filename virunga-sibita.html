@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Virunga : un parc, cinq mondes</title>
+<meta name="claude:search" content="Site d’information en français sur l’environnement du parc national des Virunga (RDC) : volcans, forêt, savane, lac Édouard, faune, menaces et protection. Se lit de haut en bas, avec un profil d’altitude illustré. Parent d’un petit guide ou d’une page de présentation d’un parc naturel africain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8eae3;--ink:#1c2a22;--muted:#4d5d53;--green:#244a35;--moss:#6f8f3f;--lava:#c4421a;--mist:#c9d6d0;--card:#f3f4ef;--line:#b9c3bb;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141d18;--ink:#e6ebe4;--muted:#a3b2a8;--green:#7fb08f;--moss:#9fbf63;--lava:#ff7a4d;--mist:#23332a;--card:#1b2822;--line:#33463b}}
+:root[data-theme="dark"]{--bg:#141d18;--ink:#e6ebe4;--muted:#a3b2a8;--green:#7fb08f;--moss:#9fbf63;--lava:#ff7a4d;--mist:#23332a;--card:#1b2822;--line:#33463b}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Source Serif 4",Georgia,serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;line-height:1.1;margin:0}
+a{color:var(--lava)}
+a:focus-visible{outline:3px solid var(--lava);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:16px 0;font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:500;font-size:15px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--lava)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(#1b2b3a,#3b3a45 55%,#6a4a3c);color:#f4efe6}
+.hero nav a{color:#f4efe6}
+.hero h1{font-size:clamp(46px,9vw,112px);font-weight:800;letter-spacing:-.03em;padding:8vh 0 0}
+.hero p.lead{max-width:34em;font-size:20px;margin:18px 0 0;color:#e6dccd}
+.hero svg{display:block;width:100%;height:auto;margin-top:-2vw}
+.glow{animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.glow{animation:none}html{scroll-behavior:auto}}
+section{padding:72px 0}
+h2{font-size:clamp(30px,5vw,48px);font-weight:700;letter-spacing:-.02em;margin-bottom:20px}
+p{max-width:40em;margin:0 0 1em}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:36px;border-top:2px solid var(--green)}
+.facts div{padding:16px 18px 6px 0}
+.facts b{font:800 34px "Bricolage Grotesque",Arial,sans-serif;color:var(--green);display:block}
+.facts span{font-size:15px;color:var(--muted)}
+.profile{background:var(--mist)}
+.zones{list-style:none;margin:32px 0 0;padding:0;border-left:4px solid var(--green)}
+.zones li{position:relative;padding:0 0 28px 26px}
+.zones li::before{content:"";position:absolute;left:-10px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--lava)}
+.zones li:nth-child(2)::before{background:var(--moss)}.zones li:nth-child(3)::before{background:#b89a3c}.zones li:nth-child(4)::before{background:#3d7f9c}.zones li:nth-child(5)::before{background:#8fa9b5}
+.zones h3{font-size:24px}
+.zones .alt{font:600 14px "Bricolage Grotesque",Arial,sans-serif;color:var(--muted)}
+.zones p{margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0;font-size:17px}
+.threat{border-left:5px solid var(--lava)}
+.protect{background:var(--green);color:#f1f3ec}
+.protect h2{color:#f1f3ec}
+.protect .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)}
+.protect a{color:#ffc3a8}
+:root[data-theme="dark"] .protect,@media (prefers-color-scheme:dark){}
+.note{font-size:16px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:36px}
+footer{padding:36px 0 48px;font-size:15px;color:var(--muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .protect{background:#1f3a2b}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<nav aria-label="Navigation principale"><a href="#altitude">Du lac aux glaciers</a><a href="#faune">Faune</a><a href="#menaces">Menaces</a><a href="#protection">Protection</a><a href="#visiter">Visiter</a></nav>
+<h1>Virunga</h1>
+<p class="lead">Un seul parc, en République démocratique du Congo, où se côtoient volcans actifs, forêt de montagne, savane, lac et glaciers équatoriaux.</p>
+</div>
+<svg viewBox="0 0 1200 330" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient></defs>
+<circle class="glow" cx="760" cy="104" r="120" fill="url(#g)"/>
+<path d="M0 250 L180 190 L300 215 L430 160 L560 205 L640 190 L730 112 L772 112 L880 190 L1000 150 L1100 195 L1200 170 V330 H0Z" fill="#2b3a40"/>
+<path d="M730 112 L748 118 L760 108 L772 112 L748 104Z" fill="#ff7a3d"/>
+<path d="M0 285 L140 250 L260 272 L420 232 L600 270 L780 240 L960 275 L1100 250 L1200 268 V330 H0Z" fill="#1e3a2c"/>
+<path d="M0 312 L200 292 L420 308 L700 288 L950 306 L1200 294 V330 H0Z" fill="#142a20"/>
+</svg>
+</header>
+
+<main>
+<section>
+<div class="wrap">
+<h2>Le plus ancien parc national d’Afrique</h2>
+<p>Créé en 1925, le parc national des Virunga s’étend dans l’est de la RDC, le long des frontières avec l’Ouganda et le Rwanda. Il est inscrit au patrimoine mondial de l’UNESCO depuis 1979, en raison de la diversité de ses paysages et de ses espèces.</p>
+<p>Ici, la géologie fabrique le vivant : le rift est-africain apporte des cendres volcaniques fertiles, les pentes captent la pluie, et chaque tranche d’altitude porte sa propre communauté de plantes et d’animaux.</p>
+<div class="facts">
+<div><b>≈ 7 800 km²</b><span>de superficie</span></div>
+<div><b>3 470 m</b><span>sommet du Nyiragongo</span></div>
+<div><b>1979</b><span>inscription à l’UNESCO</span></div>
+<div><b>1925</b><span>création du parc</span></div>
+</div>
+</div>
+</section>
+
+<section class="profile" id="altitude">
+<div class="wrap">
+<h2>Du lac aux glaciers : cinq milieux</h2>
+<p>Lisez ce profil de bas en haut : plus on monte, plus la végétation et le climat changent.</p>
+<ol class="zones" reversed>
+<li><span class="alt">Plus de 5 000 m · Rwenzori</span><h3>Neiges et glaciers équatoriaux</h3><p>Sur le versant congolais des monts Rwenzori, des sommets dépassent 5 000 m. Les glaciers y reculent avec le réchauffement du climat.</p></li>
+<li><span class="alt">2 500 à 3 500 m · Volcans</span><h3>Volcans actifs et landes d’altitude</h3><p>Le Nyiragongo abrite un lac de lave, et le Nyamulagira est l’un des volcans les plus actifs d’Afrique. Sur les coulées anciennes, une végétation basse reprend peu à peu.</p></li>
+<li><span class="alt">1 500 à 2 500 m · Massif des Virunga</span><h3>Forêt de montagne et bambouseraie</h3><p>Brumeuse et dense, c’est l’habitat des gorilles de montagne. La forêt retient l’eau et nourrit les rivières en contrebas.</p></li>
+<li><span class="alt">Vers 900 m · Plaine</span><h3>Savane</h3><p>Les herbes hautes et les acacias accueillent éléphants, buffles, antilopes et lions, dans le fossé du rift.</p></li>
+<li><span class="alt">Environ 900 m · Lac Édouard</span><h3>Lac et rivières</h3><p>Le lac Édouard et la rivière Semliki font vivre une grande population d’hippopotames, de nombreux oiseaux d’eau et des pêcheries locales.</p></li>
+</ol>
+</div>
+</section>
+
+<section id="faune">
+<div class="wrap">
+<h2>Une faune de premier plan</h2>
+<div class="grid">
+<div class="card"><h3>Gorilles de montagne</h3><p>Une partie importante de la population mondiale vit dans le massif des Virunga, partagé entre la RDC, l’Ouganda et le Rwanda. L’espèce reste menacée, mais ses effectifs ont augmenté ces dernières décennies.</p></div>
+<div class="card"><h3>Chimpanzés</h3><p>Des groupes vivent dans les forêts de plus basse altitude, notamment dans le secteur de Tongo.</p></div>
+<div class="card"><h3>Hippopotames et oiseaux</h3><p>Le lac Édouard et ses berges sont un refuge pour les hippopotames et pour de nombreux oiseaux résidents et migrateurs.</p></div>
+<div class="card"><h3>Savane</h3><p>Éléphants, buffles, cobs de Buffon et lions se partagent les plaines, au pied des volcans.</p></div>
+</div>
+</div>
+</section>
+
+<section id="menaces" style="background:var(--mist)">
+<div class="wrap">
+<h2>Ce qui met le parc en danger</h2>
+<div class="grid">
+<div class="card threat"><h3>Déforestation et charbon</h3><p>La demande en charbon de bois et en terres agricoles grignote les lisières, dans une région très densément peuplée.</p></div>
+<div class="card threat"><h3>Braconnage et pêche illégale</h3><p>Le gibier et les ressources du lac Édouard sont exploités de manière illégale, ce qui fragilise les populations animales.</p></div>
+<div class="card threat"><h3>Insécurité</h3><p>La présence de groupes armés dans l’est de la RDC met en danger les gardes, les communautés et la conservation. Plus de 200 gardes sont morts en service depuis les années 1990.</p></div>
+<div class="card threat"><h3>Pressions extractives</h3><p>Des projets pétroliers ont déjà été envisagés dans le parc. Les défenseurs de la nature s’y opposent, car ils menaceraient le lac et sa pêche.</p></div>
+<div class="card threat"><h3>Climat</h3><p>La fonte des glaciers du Rwenzori et le dérèglement des pluies modifient les milieux et les ressources en eau.</p></div>
+</div>
+</div>
+</section>
+
+<section class="protect" id="protection">
+<div class="wrap">
+<h2>Protéger le parc avec les communautés</h2>
+<p>L’Institut congolais pour la conservation de la nature (ICCN) gère le parc, avec l’appui de partenaires comme la Fondation Virunga. Les gardes patrouillent en forêt, sur le lac et dans les savanes, souvent au péril de leur vie.</p>
+<div class="grid">
+<div class="card"><h3>Énergie propre</h3><p>Des centrales hydroélectriques construites dans le parc fournissent de l’électricité aux villes voisines et offrent une alternative au charbon de bois.</p></div>
+<div class="card"><h3>Emplois locaux</h3><p>L’agriculture, la pêche encadrée et le tourisme créent des revenus qui rendent la forêt plus utile debout que coupée.</p></div>
+<div class="card"><h3>Éducation à l’environnement</h3><p>Sensibiliser les riverains aux règles du parc et à ses services (eau, pluie, sols) renforce la protection au quotidien.</p></div>
+</div>
+</div>
+</section>
+
+<section id="visiter">
+<div class="wrap">
+<h2>Visiter, une fois les conditions réunies</h2>
+<p>Goma est la porte d’entrée habituelle du parc. L’accès aux gorilles, au Nyiragongo ou au lac Édouard dépend de la situation sécuritaire, qui peut changer vite.</p>
+<p>Avant tout déplacement, renseignez-vous auprès de l’ICCN ou de la Fondation Virunga, réservez uniquement avec des opérateurs agréés, et suivez les consignes des gardes.</p>
+<p class="note">Les chiffres de cette page sont des ordres de grandeur. Vérifiez-les auprès de l’ICCN, de la Fondation Virunga ou de l’UNESCO avant de les citer.</p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">Page d’information sur l’environnement du parc national des Virunga, RDC.</div></footer>
+</body>
+</html>
